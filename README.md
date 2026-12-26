@@ -8,7 +8,7 @@
 
 ## 👋 About Me
 
-I'm a DevOps Engineer with 1+ year of professional experience in AWS cloud infrastructure support, CI/CD operations and system monitoring.
+I'm a DevOps Engineer with 1.5+ year of professional experience in AWS cloud infrastructure support, CI/CD operations and system monitoring.
 
 I enjoy building and automating infrastructure, designing CI/CD pipelines, containerizing applications and exploring cloud-native technologies. My hands-on experience includes AWS, Docker, Kubernetes, Terraform, Ansible, Jenkins and GitHub Actions.
 
