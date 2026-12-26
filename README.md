@@ -1,4 +1,4 @@
-# 🚀 ADARSH
+# 🪖 ADARSH
 
 **DevOps Engineer • AWS Cloud • CI/CD • Infrastructure Automation**
 
