@@ -30,47 +30,40 @@ Beyond traditional DevOps, I'm exploring **AIOps, MLOps, LLMOps and Agentic AI**
 
 ---
 
-## 💻 Languages & Technical Skills
+## ⚡Tech Stack
 
-**Scripting & Programming**
-- Python, Bash/Shell, SQL
+☁️ Cloud & Infrastructure
+AWS (EC2, VPC, S3, IAM, RDS, EKS, Route 53, CloudWatch, ALB, Auto Scaling, CloudFront), Terraform, AWS CloudFormation
 
-**Infrastructure & Configuration**
-- Terraform (HCL), AWS CloudFormation, Ansible, YAML
+### 🐳 Containers & Orchestration
+Docker, Docker Swarm, Kubernetes, Helm
 
-**Operating Systems**
-- Linux (Ubuntu)
+### 🔄 CI/CD & Build Automation
+Jenkins, GitHub Actions, Maven, npm
 
-**Application & Web Technologies**
-- Maven, npm, Nginx, Apache HTTP Server, Tomcat
+### ⚙️ Configuration Management
+Ansible, Ansible Playbooks
 
----
+### 🔍 Code Quality & Artifact Management
+SonarQube, Nexus Repository Manager
 
-## ⚡ Tech Stack
+### 📊 Monitoring & Observability
+Prometheus, Grafana, ELK Stack, AWS CloudWatch
 
-**☁️ Cloud & AWS**
-- AWS: EC2, VPC, S3, IAM, RDS, Route 53, CloudWatch, EKS, ELB/ALB, Auto Scaling, CloudFront
+### 💻 Programming & Scripting
+Python, Bash/Shell, SQL
 
-**🐳 Containers & Orchestration**
-- Docker, Docker Swarm, Kubernetes, Helm
+### 🐧 Operating Systems
+Linux (Ubuntu)
 
-**🏗️ Infrastructure as Code & Configuration Management**
-- Terraform, AWS CloudFormation, Ansible
+### 🌐 Web Servers & Application Technologies
+Nginx, Apache HTTP Server, Tomcat
 
-**🔄 CI/CD & Build Automation**
-- Jenkins, GitHub Actions, Maven, npm
+### 🗄️ Databases & Data Analytics
+MySQL, PostgreSQL, Pandas, NumPy, Power BI, Microsoft Excel
 
-**🔍 Code Quality & Artifact Management**
-- SonarQube, Nexus Repository Manager
-
-**📊 Monitoring & Observability**
-- Prometheus, Grafana, ELK Stack, AWS CloudWatch
-
-**🗄️ Databases & Data Tools**
-- MySQL, PostgreSQL, Python, Pandas, Power BI, Excel
-
-**🔧 Version Control & Collaboration**
-- Git, GitHub, JIRA, Agile, Scrum
+### 🔧 Version Control & Collaboration
+Git, GitHub, JIRA, Agile, Scrum
 
 ---
 
