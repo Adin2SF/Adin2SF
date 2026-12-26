@@ -32,38 +32,23 @@ Beyond traditional DevOps, I'm exploring **AIOps, MLOps, LLMOps and Agentic AI**
 
 ## ⚡Tech Stack
 
-☁️ Cloud & Infrastructure
-AWS (EC2, VPC, S3, IAM, RDS, EKS, Route 53, CloudWatch, ALB, Auto Scaling, CloudFront), Terraform, AWS CloudFormation
+## ⚡ Tech Stack
 
-### 🐳 Containers & Orchestration
-Docker, Docker Swarm, Kubernetes, Helm
-
-### 🔄 CI/CD & Build Automation
-Jenkins, GitHub Actions, Maven, npm
-
-### ⚙️ Configuration Management
-Ansible, Ansible Playbooks
-
-### 🔍 Code Quality & Artifact Management
-SonarQube, Nexus Repository Manager
-
-### 📊 Monitoring & Observability
-Prometheus, Grafana, ELK Stack, AWS CloudWatch
-
-### 💻 Programming & Scripting
-Python, Bash/Shell, SQL
-
-### 🐧 Operating Systems
-Linux (Ubuntu)
-
-### 🌐 Web Servers & Application Technologies
-Nginx, Apache HTTP Server, Tomcat
-
-### 🗄️ Databases & Data Analytics
-MySQL, PostgreSQL, Pandas, NumPy, Power BI, Microsoft Excel
-
-### 🔧 Version Control & Collaboration
-Git, GitHub, JIRA, Agile, Scrum
+- **Cloud & Infrastructure:** AWS (EC2, VPC, S3, IAM, RDS, EKS, ALB, Route 53, CloudWatch, CloudFront), Azure, GCP
+- **Containers & Orchestration:** Docker, Docker Swarm, Kubernetes, Helm
+- **Infrastructure as Code:** Terraform, AWS CloudFormation
+- **CI/CD & Build Automation:** Jenkins, GitHub Actions, Maven, npm
+- **Configuration Management:** Ansible, Ansible Playbooks
+- **Code Quality & Artifact Management:** SonarQube, Nexus Repository Manager
+- **Monitoring & Observability:** Prometheus, Grafana, ELK Stack, AWS CloudWatch
+- **Scripting & Programming:** Python, Bash/Shell, YAML
+- **Operating Systems:** Linux (Ubuntu)
+- **Web & Application Servers:** Nginx, Apache HTTP Server, Tomcat
+- **Networking:** VPC, Subnets, Route Tables, Internet Gateway, NAT Gateway, Security Groups, DNS, Load Balancing
+- **Databases:** MySQL, PostgreSQL
+- **Data Analytics:** Pandas, NumPy, Power BI, Excel, SQL
+- **Version Control & Collaboration:** Git, GitHub, JIRA, Agile, Scrum
+- **AI & Emerging Technologies:** AIOps, MLOps, LLMOps, AI Automation, Agentic AI (Exploring)
 
 ---
 
