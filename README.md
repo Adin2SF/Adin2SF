@@ -32,8 +32,6 @@ Beyond traditional DevOps, I'm exploring **AIOps, MLOps, LLMOps and Agentic AI**
 
 ## ⚡Tech Stack
 
-## ⚡ Tech Stack
-
 - **Cloud & Infrastructure:** AWS (EC2, VPC, S3, IAM, RDS, EKS, ALB, Route 53, CloudWatch, CloudFront), Azure, GCP
 - **Containers & Orchestration:** Docker, Docker Swarm, Kubernetes, Helm
 - **Infrastructure as Code:** Terraform, AWS CloudFormation
